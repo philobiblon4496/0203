@@ -1,0 +1,324 @@
+/* ============================== css 변수선언 / 초기화 =============================== */
+:root{
+  --bg-color: #bfd9f2;
+  --foot-color: #95badf;
+  --text-color: #555;
+  --white: #f1f1f1;
+  --gray: #ccc;
+  --accent-color: #8baab9;
+  --hover-color: rgb(96, 130, 223);
+
+  --padding-ex-lg: 160px;
+  --padding-lg: 100px;
+  --padding-md: 60px;
+  --padding-sm: 40px;
+  --padding-mc: 20px;
+
+  --font-lg: 24px;
+  --font-md: 18px;
+  --font-sm: 14px;
+}
+
+*{margin: 0; padding: 0; box-sizing: border-box;}
+ul, li{list-style: none;}
+a{text-decoration: none; color: inherit;}
+button{
+  border: none; outline: none;
+  font-size: inherit;
+  background-color: transparent;
+}
+body{
+  font-family: "Monaco", sans-serif;
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+
+
+/* ==================================  header ====================================== */
+
+header{
+  width: 100%;
+  position: fixed;
+  top: 0; left: 0;
+  z-index: 2;
+}
+nav{
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: var(--padding-mc);
+}
+nav>.wrap{
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo a{
+  font-size: var(--font-lg);
+  color: var(--white);
+  display: block;
+}
+.gnb{
+  display: flex;
+  gap: var(--padding-md);
+}
+.gnb a{
+  font-size: var(--font-md);
+  font-weight: bold;
+  color: var(--white);
+}
+.gnb .login a{
+  display: block;
+  border: 1px solid var(--white);
+  padding: 0 calc(var(--padding-md)/2);
+}
+.gnb a:hover{
+  color: var(--hover-color);
+}
+.login a:hover{
+  border-color: var(--hover-color);
+}
+.toggle{
+  position: absolute;
+  right: var(--padding-mc);
+  font-size: var(--font-lg);
+  color: var(--white);
+  display: none;
+  
+}
+
+
+
+/* ==================================  #banner ====================================== */
+
+section>.wrap{
+  max-width: 1200px;
+  margin: auto;
+}
+#banner{
+  width: 100%;
+  height: 100vh;
+  min-height: 768px;
+  background: url(../img/banner.jpg) center/cover;
+  position: relative;
+  overflow: hidden;
+}
+#banner .title{
+  padding: var(--padding-ex-lg) var(--padding-mc) 0;
+}
+#banner .title img{
+  width: 100%;
+}
+.search{
+  position: absolute;
+  width: 100%;
+  bottom: 0; left: 0; 
+  background-color: var(--bg-color);
+}
+.search>.wrap{
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--padding-sm) var(--padding-mc);
+}
+.search .txt{
+  font-size: var(--font-md);
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: var(--accent-color);
+}
+.search .cog{
+  font-size: var(--font-lg);
+  color: var(--accent-color);
+}
+
+
+
+
+/* ==================================  #content ====================================== */
+
+#content{
+  margin-top: var(--padding-lg);
+  width: 100%;
+}
+#content .wrap{
+  padding: var(--padding-mc);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--padding-mc);
+}
+#content .box img{
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#content .box .txt{
+  border: 2px solid var(--gray);
+  border-top: none;
+  padding: var(--padding-mc);
+}
+#content h2{
+  font-size: var(--font-md);
+  margin-bottom: var(--padding-mc);
+}
+#content p{
+  font-size: var(--font-sm);
+}
+#content .btn{
+  text-align: center;
+  margin: var(--padding-lg) 0;
+}
+#content .btn button{
+  padding: var(--padding-mc) var(--padding-md);
+  border: 2px solid var(--bg-color);
+  border-radius: var(--padding-sm);
+  color: var(--bg-color);
+  font-size: var(--font-md);
+  font-weight: bold;
+  cursor: pointer;
+}
+#content .btn button:hover{
+  color: var(--hover-color);
+  border-color: var(--hover-color);
+}
+
+
+
+
+/* ==================================  #content ====================================== */
+
+
+footer{
+  width: 100%;
+  background-color: var(--foot-color);
+  font-size: var(--font-md);
+}
+footer .wrap{
+  max-width: 1200px;
+  margin: auto;
+  padding: var(--padding-sm) var(--padding-md);
+  display: flex;
+  justify-content: space-around;
+  align-content: center;
+}
+footer .menu{
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+  line-height: 2.4;
+}
+footer a{
+  color: var(--white);
+}
+footer .txt{
+  width: 40%;
+  padding-left: var(--padding-lg);
+  color: var(--white);
+}
+footer .menu a:hover{
+  color: var(--hover-color);
+}
+footer .icon{
+  width: 100%;
+  margin-top: var(--padding-mc);
+  display: flex;
+  gap: var(--padding-mc);
+}
+footer .icon a{
+  font-size: var(--font-lg);
+}
+footer .icon i:hover{
+  color: var(--hover-color);
+}
+footer .author{
+  max-width: 1200px;
+  margin: var(--padding-md) auto 0;
+  border-top: 2px solid var(--accent-color);
+  padding: var(--padding-md) 0;
+  text-align: center;
+  color: var(--white);
+}
+
+
+
+@media screen and (max-width:980px){
+  :root{
+    --padding-ex-lg: 200px;
+    --paddong-lg: 60px;
+    --paddong-md: 40px;
+    --paddong-sm: 30px;
+    --paddong-mc: 16px;
+
+    --font-md: 16px;
+    --font-sm: 12px;
+  }
+  footer .wrap{
+    text-align: center;
+    flex-wrap: wrap;
+    gap: var(--padding-md);
+  }
+  footer .menu{
+    width: 100%;
+  }
+  footer .txt{
+    width: 100%;
+    padding: 0;
+  }
+  footer .icon{
+    justify-content: center;
+  }
+}
+@media screen and (max-width:768px){
+  :root{
+    --font-md: 14px;
+  } 
+  nav>.wrap{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .gnb{
+    width: 100%;
+    gap: 0;
+    flex-direction: column;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.5s;
+  }
+  .gnb.active{
+    max-height: 400px;
+  }
+  .gnb a, .gnb .login a{
+    width: 100%;
+    display: block;
+    text-align: center;
+    padding: var(--padding-mc) 0;
+  }
+  .gnb a:hover{
+    background-color: var(--hover-color);
+    color: var(--white);
+  }
+  .toggle{
+    display: block;
+  }
+  #content .wrap{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width:480px) {
+  :root{
+    --paddong-lg: 40px;
+    --paddong-md: 30px;
+    --paddong-sm: 20px;
+  }
+  #banner{
+    height: 100vh;
+    min-height: auto;
+  }
+  #content .wrap{
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
